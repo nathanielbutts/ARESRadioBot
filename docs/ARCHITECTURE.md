@@ -27,7 +27,7 @@ A single SDR can only cover channels within usable sampled bandwidth; plan separ
 ### UI and retention
 Private channel activity timeline, listening state, original recordings, transcript and corrections, evidence-linked flags, search by time/mode/frequency and optional callsign. Default no public audio or transcripts. Configurable retention (proposed 7 days audio, 30 days metadata for pilot; review policy first), incident preservation hold, disk cap and audit logs.
 
-## Proposed implementation layout
+## Planned implementation layout
 ```text
 src/ares_radiobot/
   adapters/        # external data or device interfaces
@@ -39,7 +39,7 @@ src/ares_radiobot/
 tests/             # fixture, unit, integration and outage tests
 deploy/            # systemd and installation/rollback instructions
 ```
-The directories above describe the future implementation, not files that have already been built.
+The Phase 1 implementation lives directly in `src/ares_radiobot/`. The CLI routes fixture WAV and ALSA frames through one segmenter and one SQLite writer. See the [Phase 1 record](PHASE_1.md) for the implemented capture and storage behavior.
 
 ## Decisions to confirm during Phase 0
 - Reference host CPU/RAM/storage; availability of receiver or Internet sources; operational test and production deployment locations.

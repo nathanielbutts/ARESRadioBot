@@ -1,6 +1,6 @@
 # ARESRadioBot — Phased roadmap
 
-Phase 0 is underway. The schema and synthetic fixtures were checked locally. The physical receive-only setup still needs review. Phases 1–5 are pending. See the [Phase 0 record](PHASE_0.md). Dates and effort are intentionally uncommitted until equipment and resource availability are known. Every phase ends with a testable gate and updated documentation. A failure stops the release and is investigated before progression.
+The Phase 1 recorder runs against the supplied fixtures and a simulated ALSA process. The controlled receiver and power-cycle checks are pending. See the [Phase 0 record](PHASE_0.md) and [Phase 1 record](PHASE_1.md).
 
 | Phase | Milestone | Deliverables | Exit gate |
 |---|---|---|---|

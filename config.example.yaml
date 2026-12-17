@@ -1,4 +1,4 @@
-# Design template only. No service consumes this yet.
+# Phase 1 defaults to synthetic WAV replay into private exercise storage.
 bot: ARESRadioBot
 instance_id: ares-radiobot-warren-01
 area:
@@ -28,11 +28,14 @@ mqtt:
 radio:
   input: fixture
   audio_device: "REPLACE_WITH_STABLE_RX_DEVICE"
+  receiver_id: warren-fm-rx-01
   frequency_hz: 444100000
   mode: FM
   transmit_enabled: false
   pre_roll_ms: 500
   hang_ms: 800
+  squelch_rms: 500
+  max_zero_crossing_ratio: 0.32
   max_segment_seconds: 120
   whisper_model: "REPLACE_WITH_LOCAL_MODEL_PATH"
   audio_retention_days: 7

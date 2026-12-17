@@ -1,0 +1,67 @@
+{
+  "source": "FFmpeg libflite slt voice and generated noise/tone. No recordings, callsigns, or RF. Synthetic exercise data.",
+  "sample_rate_hz": 16000,
+  "channels": 1,
+  "sample_width_bytes": 2,
+  "fixtures": [
+    {
+      "file": "fm-exercise.wav",
+      "frames": 134160,
+      "sha256": "58cb5edf133411d6515b85d8da93444b6a5edaab0ee877bc0e0bd68113c7f78e",
+      "intervals": [
+        {
+          "kind": "quiet",
+          "start_frame": 0,
+          "end_frame": 16000
+        },
+        {
+          "kind": "speech_one",
+          "start_frame": 16000,
+          "end_frame": 50640
+        },
+        {
+          "kind": "tail_hiss",
+          "start_frame": 50640,
+          "end_frame": 56240
+        },
+        {
+          "kind": "quiet",
+          "start_frame": 56240,
+          "end_frame": 80240
+        },
+        {
+          "kind": "speech_two",
+          "start_frame": 80240,
+          "end_frame": 118160
+        },
+        {
+          "kind": "quiet",
+          "start_frame": 118160,
+          "end_frame": 134160
+        }
+      ]
+    },
+    {
+      "file": "fm-carrier-proxy.wav",
+      "frames": 96000,
+      "sha256": "594e717174e21a1b4b9f9b3a46a4bb8623f8db1d94bdb7b35fcdebd9f5c06b2d",
+      "intervals": [
+        {
+          "kind": "quiet",
+          "start_frame": 0,
+          "end_frame": 16000
+        },
+        {
+          "kind": "carrier_proxy_tone",
+          "start_frame": 16000,
+          "end_frame": 80000
+        },
+        {
+          "kind": "quiet",
+          "start_frame": 80000,
+          "end_frame": 96000
+        }
+      ]
+    }
+  ]
+}
